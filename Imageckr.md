@@ -20,6 +20,10 @@
     * I would like to be able to edit a comment on edit comment form.
     * I would like to delete a comment on delete comment modal.
 
+## Schema
+
+<img width="831" alt="image" src="https://user-images.githubusercontent.com/90580773/232702088-8fecd22f-d654-4d40-815b-5d782934b2d1.png">
+
 
 ## MVP Feature List
 
@@ -30,6 +34,7 @@
 ### 4. Albums: full CRUD
 ### 5. Bonus: Follows
 ### 6. Bonus: Favorites
+
 
 
 ## Wireframes
