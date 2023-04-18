@@ -22,7 +22,8 @@
 
 ## Schema
 
-<img width="831" alt="image" src="https://user-images.githubusercontent.com/90580773/232702088-8fecd22f-d654-4d40-815b-5d782934b2d1.png">
+<img width="750" alt="image" src="https://user-images.githubusercontent.com/90580773/232827608-60eab624-8988-430b-800d-e00992cb468a.png">
+
 
 
 ## MVP Feature List
